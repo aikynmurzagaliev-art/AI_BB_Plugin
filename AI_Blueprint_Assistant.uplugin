@@ -1,0 +1,20 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "AI Blueprint Assistant",
+	"Description": "AI-powered Blueprint generator for Unreal Engine",
+	"Category": "Editor",
+	"CreatedBy": "Kleith",
+	"CanContainContent": true,
+	"IsBetaVersion": true,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "AI_Blueprint_Assistant",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		}
+	]
+}
