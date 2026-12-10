@@ -115,10 +115,7 @@ This is an early prototype, and it is better to say so up front:
 
 C++ (editor module), Slate UI, Unreal Blueprint graph API (`UK2Node_*`, `UEdGraphSchema_K2`), asynchronous HTTP and JSON, prompt design for structured output.
 
-## License
-
-<!-- Choose one (MIT is a common choice for portfolio projects) and add a LICENSE file. -->
 
 ## Author
 
-Built by **<YOUR NAME>**. Feedback and ideas are welcome, please open an issue.
+Built by Aikyn. Feedback and ideas are welcome, please open an issue.
